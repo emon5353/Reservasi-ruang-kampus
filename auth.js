@@ -40,7 +40,7 @@ function destroySession(db, token) { if (token) db.prepare('DELETE FROM sesi WHE
    login kampus yang sesungguhnya belum ditentukan (lihat B.2.5). Untuk SSO asli (OIDC/SAML),
    isi fungsi pada mode 'oidc' setelah pihak kampus memberi alamat IdP, client id, dan secret. */
 const CAMPUS_DIRECTORY = [
-  { id: '2210511001', pass: 'mhs123', email: 'mahasiswa@kampus.ac.id', name: 'Rani Pratama', unit: 'Teknik Informatika', title: 'Mahasiswa' },
+  { id: '2210511001', pass: 'mhs123', email: 'mahasiswa@kampus.ac.id', name: 'Arzeti', unit: 'Teknik Informatika', title: 'Mahasiswa' },
   { id: '2210511002', pass: 'mhs123', email: 'dewi@kampus.ac.id', name: 'Dewi Anggraini', unit: 'Sistem Informasi', title: 'Mahasiswa' },
   { id: '198503122010', pass: 'dosen123', email: 'hendra@kampus.ac.id', name: 'Dr. Hendra Wijaya', unit: 'Dosen Teknik Informatika', title: 'Dosen' },
   { id: 'ADM001', pass: 'admin123', email: 'admin@kampus.ac.id', name: 'Admin Ruang', unit: 'Biro Akademik', title: 'Staf Akademik', admin: true }

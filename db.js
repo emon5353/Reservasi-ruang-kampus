@@ -118,7 +118,7 @@ function seed(db) {
     // Akun demo dari laporan (bagian 8). GANTI kata sandi admin sebelum dipasang online.
     const ins = db.prepare('INSERT INTO users (email, nama, organisasi, password, role) VALUES (?,?,?,?,?)');
     ins.run('admin@kampus.ac.id', 'Admin Ruang', 'Biro Akademik', hashPassword('admin123'), 'admin');
-    ins.run('mahasiswa@kampus.ac.id', 'Rani Pratama', 'HMTI', hashPassword('mahasiswa123'), 'mahasiswa');
+    ins.run('mahasiswa@kampus.ac.id', 'Arzeti', 'HMTI', hashPassword('mahasiswa123'), 'mahasiswa');
   }
 }
 

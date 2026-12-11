@@ -238,10 +238,10 @@
     var t = todayISO();
     store.set('users', [
       { email: 'admin@kampus.ac.id', name: 'Admin Ruang', org: 'Biro Akademik', role: 'admin' },
-      { email: 'mahasiswa@kampus.ac.id', name: 'Rani Pratama', org: 'HMTI', role: 'user' }
+      { email: 'mahasiswa@kampus.ac.id', name: 'Arzeti', org: 'HMTI', role: 'user' }
     ]);
     store.set('bookings', [
-      mk('b1', 'mahasiswa@kampus.ac.id', 'Rani Pratama', 'HMTI', 'd21', t, 10, 11, 'Rapat divisi acara', 8, 'pending'),
+      mk('b1', 'mahasiswa@kampus.ac.id', 'Arzeti', 'HMTI', 'd21', t, 10, 11, 'Rapat divisi acara', 8, 'pending'),
       mk('b2', 'budi@kampus.ac.id', 'Budi Santoso', 'Pribadi', 'r34', t, 13, 14, 'Diskusi kelompok skripsi', 6, 'approved'),
       mk('b3', 'sari@kampus.ac.id', 'Sari Wulandari', 'BEM', 'd21', t, 16, 17, 'Evaluasi program kerja', 9, 'rejected', 'Ruangan dipakai untuk kegiatan fakultas.'),
       mk('b4', 'dimas@kampus.ac.id', 'Dimas Aryo', 'Himpunan Mesin', 'd21', t, 9, 10, 'Latihan presentasi lomba', 5, 'approved'),
@@ -914,7 +914,7 @@
      kampus (IdP). Di Increment 6, cukup ganti isi SSO.login() supaya memanggil SSO asli
      (OIDC/SAML lewat server). Bagian lain aplikasi tidak perlu diubah. */
   var CAMPUS_DIRECTORY = [
-    { id: '2210511001', pass: 'mhs123', email: 'mahasiswa@kampus.ac.id', name: 'Rani Pratama', unit: 'Teknik Informatika', title: 'Mahasiswa' },
+    { id: '2210511001', pass: 'mhs123', email: 'mahasiswa@kampus.ac.id', name: 'Arzeti', unit: 'Teknik Informatika', title: 'Mahasiswa' },
     { id: '2210511002', pass: 'mhs123', email: 'dewi@kampus.ac.id', name: 'Dewi Anggraini', unit: 'Sistem Informasi', title: 'Mahasiswa' },
     { id: '198503122010', pass: 'dosen123', email: 'hendra@kampus.ac.id', name: 'Dr. Hendra Wijaya', unit: 'Dosen Teknik Informatika', title: 'Dosen' },
     { id: 'ADM001', pass: 'admin123', email: 'admin@kampus.ac.id', name: 'Admin Ruang', unit: 'Biro Akademik', title: 'Staf Akademik', admin: true }
@@ -941,7 +941,6 @@
   }
   function ssoDialogHTML() {
     return '<h2 class="h" style="margin-bottom:6px">Masuk dengan Akun Kampus</h2>' +
-      '<p class="muted small" style="margin-bottom:14px">Anda masuk lewat layanan login kampus (SSO). Kata sandi dicek oleh layanan itu, bukan disimpan oleh web ini.</p>' +
       '<form id="ssoForm" novalidate>' +
         '<div class="field"><label for="ssoId">NIM / NIP</label><input id="ssoId" autocomplete="username" inputmode="text" required></div>' +
         '<div class="field"><label for="ssoPass">Kata sandi kampus</label><div class="pw"><input id="ssoPass" type="password" autocomplete="current-password" required><button type="button" class="link" data-act="toggle-pass" data-target="ssoPass">Tampilkan</button></div></div>' +
@@ -1300,17 +1299,17 @@
     h('h2', 'sari@kampus.ac.id', 'Sari Wulandari', 'BEM', 'aula', 1, 13, 16, 'Seminar kepemimpinan mahasiswa', 45, 'approved', 5);
     h('h3', 'budi@kampus.ac.id', 'Budi Santoso', 'Pribadi', 'r34', 2, 10, 12, 'Bimbingan skripsi kelompok', 8, 'approved', 20);
     h('h4', 'lina@kampus.ac.id', 'Lina Maharani', 'UKM Fotografi', 'mm', 2, 13, 15, 'Pelatihan editing foto', 12, 'approved', null);
-    h('h5', 'mahasiswa@kampus.ac.id', 'Rani Pratama', 'HMTI', 'd21', 3, 14, 16, 'Rapat divisi humas', 8, 'approved', 0);
+    h('h5', 'mahasiswa@kampus.ac.id', 'Arzeti', 'HMTI', 'd21', 3, 14, 16, 'Rapat divisi humas', 8, 'approved', 0);
     h('h6', 'sari@kampus.ac.id', 'Sari Wulandari', 'BEM', 'd21', 3, 16, 17, 'Evaluasi kegiatan bulanan', 9, 'rejected', null, 'Bentrok dengan kegiatan fakultas.');
     h('h7', 'dimas@kampus.ac.id', 'Dimas Aryo', 'Himpunan Mesin', 'd22', 4, 8, 9, 'Diskusi tugas besar', 4, 'cancelled', null);
     h('h8', 'lina@kampus.ac.id', 'Lina Maharani', 'UKM Fotografi', 'r21', 5, 9, 11, 'Rapat pengurus', 10, 'approved', 1);
     h('h9', 'budi@kampus.ac.id', 'Budi Santoso', 'Pribadi', 'sem', 6, 13, 16, 'Latihan sidang proposal', 14, 'approved', null);
-    h('h10', 'mahasiswa@kampus.ac.id', 'Rani Pratama', 'HMTI', 'd21', 8, 10, 11, 'Brainstorming proker', 7, 'approved', 4);
+    h('h10', 'mahasiswa@kampus.ac.id', 'Arzeti', 'HMTI', 'd21', 8, 10, 11, 'Brainstorming proker', 7, 'approved', 4);
     if (!have.s1) {
       var d = addDays(todayISO(), 1);
       while (new Date(d + 'T00:00:00').getDay() !== 1) d = addDays(d, 1);
       for (var i = 0; i < 4; i++) {
-        var b = mk('s' + (i + 1), 'mahasiswa@kampus.ac.id', 'Rani Pratama', 'HMTI', 'r21', addDays(d, i * 7), 15, 16, 'Rapat rutin pengurus HMTI', 8, 'pending');
+        var b = mk('s' + (i + 1), 'mahasiswa@kampus.ac.id', 'Arzeti', 'HMTI', 'r21', addDays(d, i * 7), 15, 16, 'Rapat rutin pengurus HMTI', 8, 'pending');
         b.seriesId = 'Sdemo1'; b.seriesNo = i + 1; b.seriesN = 4; b.repeat = 'weekly';
         add.push(b);
       }
