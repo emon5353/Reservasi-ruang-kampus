@@ -1,0 +1,8 @@
+server/data/
+*.db
+*.db-shm
+*.db-wal
+# berkas cookie/sesi hasil uji curl
+server/*.txt
+!server/README.txt
+node_modules/

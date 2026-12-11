@@ -1,0 +1,11 @@
+{
+  "name": "reservasi-ruang-kampus-server",
+  "version": "6.0.0",
+  "description": "Backend REST API dan database SQLite untuk Sistem Reservasi Ruang Diskusi / Ruang Rapat Kampus (Kelompok 6 SIREG 3C)",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  }
+}
