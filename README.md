@@ -1,4 +1,4 @@
-# Backend Reservasi Ruang Kampus (Increment 5, bagian Arzeti)
+# Backend Reservasi Ruang Kampus
 
 REST API (JSON) + database SQLite + penyajian berkas antarmuka. Tanpa library tambahan (hanya modul bawaan Node.js).
 
